@@ -1,0 +1,14 @@
+# Local run logs and test output
+*.log
+*.csv
+!examples/*.csv
+TestResults/
+testResults.xml
+coverage.xml
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
